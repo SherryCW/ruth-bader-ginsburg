@@ -240,9 +240,6 @@ This project is for research, education, and reasoning practice only. It is not 
 ---
 
 ## Credits
-
-Generated with [女娲 · Skill造人术](https://github.com/alchaincyf/nuwa-skill).  
-Created by [花叔](https://x.com/AlchainHust).  
 Repository maintained by [SherryCW](https://github.com/SherryCW).
 
 ## License
