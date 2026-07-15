@@ -1,0 +1,4 @@
+interface:
+  display_name: "Ruth Bader Ginsburg Perspective"
+  short_description: "Analyze decisions through RBG's institutional lens"
+  default_prompt: "Use $ruth-bader-ginsburg-perspective to examine this issue through concrete harm, institutional roles, and durable persuasion."
